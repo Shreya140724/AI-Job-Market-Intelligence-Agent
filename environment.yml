@@ -1,0 +1,14 @@
+name: ai_job_agent
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - pandas
+      - streamlit
+      - spacy
+      - scikit-learn
+      - matplotlib
+      - apscheduler
+      - playwright
