@@ -97,7 +97,7 @@ recommendations.
 ![Resume Match](demo/Resume.jpg)
 ![Skill Detected according to Resume](demo/R2.jpg)
 
-> 📌 Add your screenshots inside a `demo/` folder in the repository.
+> 📌 Can add your custom dataset too.
 
 ------------------------------------------------------------------------
 
