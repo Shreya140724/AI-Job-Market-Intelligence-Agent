@@ -84,6 +84,34 @@ recommendations.
 
 ------------------------------------------------------------------------
 
+## 📊 Demo Screenshots
+
+### 🔥 Dashboard Overview
+![Dashboard Overview](demo/UI.jpg)
+
+### 📈 Skill Demand Analysis
+![Skill Demand](demo/skill.jpg)
+
+
+### 🎯 Resume Match Score
+![Resume Match](demo/Resume.jpg)
+![Skill Detected according to Resume](demo/R2.jpg)
+
+> 📌 Add your screenshots inside a `demo/` folder in the repository.
+
+------------------------------------------------------------------------
+
+## 📈 Intelligence Components
+
+- TF-IDF weighted skill extraction
+- Market demand normalization (%)
+- Skill co-occurrence matrix
+- Location normalization layer
+- Market-weighted resume scoring
+- Personalized gap recommendations
+  
+------------------------------------------------------------------------
+
 ## 🗂 Project Structure
 
     AI_Job_Agent/
@@ -144,13 +172,13 @@ Place Kaggle dataset inside:
 
 ## 🚀 Usage
 
-### Ingest Jobs
+### 3️⃣ Ingest Jobs
 
 ``` bash
 python main.py
 ```
 
-### Launch Dashboard
+### 4️⃣ Launch Dashboard
 
 ``` bash
 python -m streamlit run dashboard/app.py
@@ -180,6 +208,23 @@ matching.
 
 ------------------------------------------------------------------------
 
+
+## 📌 Why This Project Matters
+
+Most job analytics projects only scrape data.
+
+This system:
+
+✔ Uses NLP \
+✔ Performs demand-weighted intelligence \
+✔ Personalizes results \
+✔ Provides actionable career recommendations 
+
+It bridges market data with individual skill evaluation.
+
+------------------------------------------------------------------------
+
+
 ## 🔮 Future Enhancements
 
 -   Sentence-transformer embeddings for semantic matching
@@ -191,4 +236,4 @@ matching.
 ## 👩‍💻 Author
 
 **Shreya Sidabache**\
-AI/ML-focused software engineer building practical intelligence systems.
+AI/ML Engineer
